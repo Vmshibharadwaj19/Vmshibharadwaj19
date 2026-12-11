@@ -14,9 +14,9 @@
 
 <div align="center">
 
-### ⚡ `whoami`
+# ⚡ VAMSHI | DEVOPS & CLOUD ENGINEER
 
-**Vamshi | DevOps & Cloud Engineer | Multi-Cloud Tech Geek**
+**Multi-Cloud • Infrastructure Automation • Cloud-Native Engineering**
 
 > Turning infrastructure into code and automation into superpowers.
 
@@ -30,30 +30,25 @@ role: DevOps / Cloud Engineer
 mission: Automate. Deploy. Scale. Repeat.
 
 interests:
-  - Cloud Infrastructure
-  - Multi-Cloud Engineering
+  - AWS | Azure | GCP
   - Infrastructure as Code
   - CI/CD Automation
   - Kubernetes & Containers
   - Monitoring & Observability
   - Site Reliability Engineering
 
-mindset: |
-  Build systems.
-  Automate repetitive work.
-  Eliminate manual bottlenecks.
-  Keep learning.
+mindset: Build. Break. Debug. Automate. Improve.
 ```
 
-- 🌩️ Exploring AWS, Azure, and GCP.
-- ⚙️ Building infrastructure automation with Terraform.
-- 🐳 Working with containers and Kubernetes.
-- 🔥 Learning modern DevOps workflows and cloud-native architecture.
-- 💻 From application development to cloud and infrastructure engineering.
+- 🌩️ Exploring multi-cloud architecture and cloud engineering.
+- ⚙️ Building infrastructure automation using Terraform.
+- 🐳 Exploring containerization and Kubernetes.
+- 🔥 Practicing modern CI/CD and deployment workflows.
+- 💻 Transitioning application development knowledge into cloud-native engineering.
 
 ---
 
-## ⚔️ Tech Arsenal
+## ⚔️ TECH ARSENAL
 
 <div align="center">
 
@@ -65,7 +60,7 @@ mindset: |
 
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible&theme=dark"/>
 
-### 🔄 CI/CD & GitOps
+### 🔄 CI/CD & Git
 
 <img src="https://skillicons.dev/icons?i=jenkins,githubactions,git,github&theme=dark"/>
 
@@ -89,23 +84,23 @@ mindset: |
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 FEATURED PROJECTS
 
 <div align="center">
 
-| Project | Description | Stack |
+| Project | Description | Technologies |
 |---|---|---|
 | [Terraform](https://github.com/Vmshibharadwaj19/Terraform) | Infrastructure as Code experiments | Terraform, AWS |
-| [Resume Auto Deploy](https://github.com/Vmshibharadwaj19/Resume-Auto-Deploy-Github-EC2) | Automated deployment workflow | GitHub, AWS EC2 |
+| [Resume Auto Deploy](https://github.com/Vmshibharadwaj19/Resume-Auto-Deploy-Github-EC2) | Automated resume deployment | GitHub, AWS EC2 |
 | [WebApp AWS](https://github.com/Vmshibharadwaj19/WebApp-Aws) | Web application deployment | AWS |
 | [AWS Projects](https://github.com/Vmshibharadwaj19/Aws) | Cloud learning and experiments | AWS |
-| [Static Website S3](https://github.com/Vmshibharadwaj19/Static-website-s3) | Static hosting on cloud storage | AWS S3 |
+| [Static Website S3](https://github.com/Vmshibharadwaj19/Static-website-s3) | Static website hosting | AWS S3 |
 
 </div>
 
 ---
 
-## 📈 GitHub Power Level
+## 📈 GITHUB POWER LEVEL
 
 <div align="center">
 
@@ -119,27 +114,27 @@ mindset: |
 
 ---
 
-## 🐍 Contribution Snake
+## 🐍 CONTRIBUTION SNAKE
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Vmshibharadwaj19/Vmshibharadwaj19/output/github-contribution-grid-snake.svg" alt="Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/Vmshibharadwaj19/Vmshibharadwaj19/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
 
 </div>
 
 ---
 
-## 🌌 Contribution Graph
+## 🌌 CONTRIBUTION GRAPH
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vmshibharadwaj19&theme=tokyo-night&hide_border=true&area=true&custom_title=Vamshi's%20Contribution%20Timeline"/>
+<img src="https://ghchart.rshah.org/00F7FF/Vmshibharadwaj19" alt="GitHub Contribution Graph" width="100%"/>
 
 </div>
 
 ---
 
-## 🧠 DevOps Terminal
+## 🖥️ DEVOPS TERMINAL
 
 ```bash
 vamshi@cloud:~$ ./init-devops.sh
@@ -147,9 +142,9 @@ vamshi@cloud:~$ ./init-devops.sh
 [✓] Cloud infrastructure initialized
 [✓] Terraform modules loading
 [✓] Docker containers running
-[✓] Kubernetes cluster learning
-[✓] CI/CD pipeline configured
-[✓] Monitoring dashboards online
+[✓] Kubernetes learning environment online
+[✓] CI/CD workflow configured
+[✓] Monitoring dashboards loading
 
 vamshi@cloud:~$ echo "Automate everything possible."
 
@@ -158,11 +153,11 @@ Automate everything possible.
 
 ---
 
-## 🔥 DevOps Philosophy
+## 🔥 DEVOPS PHILOSOPHY
 
 <div align="center">
 
-```text
+```javascript
 while (alive) {
     learn();
     build();
@@ -173,13 +168,13 @@ while (alive) {
 }
 ```
 
-**BUILD ⚡ AUTOMATE ⚡ DEPLOY ⚡ SCALE**
+### BUILD ⚡ AUTOMATE ⚡ DEPLOY ⚡ SCALE
 
 </div>
 
 ---
 
-## 🌐 Connect With Me
+## 🌐 CONNECT WITH ME
 
 <div align="center">
 
