@@ -2,106 +2,88 @@
 
 <div align="center">
 
-# 👨‍💻 Vamshi | DevOps • Cloud • Automation
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7B2FFF,100:FF00CC&height=220&section=header&text=VAMSHI%20⚡%20DEVOPS&fontSize=45&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Cloud%20Engineer%20%7C%20Automation%20%7C%20Multi-Cloud&descAlignY=58&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=700&lines=DevOps+%7C+Cloud+Engineer;AWS+%7C+Azure+%7C+GCP;Docker+%7C+Kubernetes+%7C+Terraform;CI%2FCD+%7C+Infrastructure+as+Code;Automating+Everything+Possible" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=24&duration=1800&pause=500&color=00F7FF&center=true&vCenter=true&width=850&lines=SYSTEM+BOOTING...;AWS+%7C+AZURE+%7C+GCP;DOCKER+%7C+KUBERNETES+%7C+TERRAFORM;AUTOMATE+EVERYTHING;BUILD.+BREAK.+DEBUG.+DEPLOY.;DEVOPS+POWER+LEVEL%3A+OVER+9000" />
 
-<img src="https://komarev.com/ghpvc/?username=Vmshibharadwaj19&label=PROFILE+VIEWS&color=00F7FF&style=for-the-badge" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Vmshibharadwaj19&label=PROFILE+VISITORS&color=00F7FF&style=for-the-badge"/>
 
 </div>
 
 ---
 
-## ⚡ About Me
+<div align="center">
+
+### ⚡ `whoami`
+
+**Vamshi | DevOps & Cloud Engineer | Multi-Cloud Tech Geek**
+
+> Turning infrastructure into code and automation into superpowers.
+
+</div>
+
+## 🧬 About Me
 
 ```yaml
-Name: Vamshi
-Role: DevOps / Cloud Engineer
-Focus:
+name: Vamshi
+role: DevOps / Cloud Engineer
+mission: Automate. Deploy. Scale. Repeat.
+
+interests:
   - Cloud Infrastructure
+  - Multi-Cloud Engineering
   - Infrastructure as Code
   - CI/CD Automation
-  - Containerization & Orchestration
+  - Kubernetes & Containers
   - Monitoring & Observability
-  - Multi-Cloud Engineering
+  - Site Reliability Engineering
 
-Currently:
-  - Building cloud-native projects
-  - Exploring Kubernetes and automation
-  - Improving DevOps engineering practices
+mindset: |
+  Build systems.
+  Automate repetitive work.
+  Eliminate manual bottlenecks.
+  Keep learning.
 ```
 
-🚀 Passionate about automation, cloud architecture, infrastructure engineering, and building reliable systems.
-
-🧠 Believe in learning by building, breaking, debugging, and rebuilding.
+- 🌩️ Exploring AWS, Azure, and GCP.
+- ⚙️ Building infrastructure automation with Terraform.
+- 🐳 Working with containers and Kubernetes.
+- 🔥 Learning modern DevOps workflows and cloud-native architecture.
+- 💻 From application development to cloud and infrastructure engineering.
 
 ---
 
-## 🛠️ Tech Stack
+## ⚔️ Tech Arsenal
 
 <div align="center">
 
-### ☁️ Cloud Platforms
+### ☁️ Multi-Cloud
 
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp" />
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp&theme=dark"/>
 
-### ⚙️ DevOps & Infrastructure
+### 🐳 DevOps & Infrastructure as Code
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible,jenkins" />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible&theme=dark"/>
 
-### 🔄 CI/CD & Version Control
+### 🔄 CI/CD & GitOps
 
-<img src="https://skillicons.dev/icons?i=git,github,githubactions" />
-
-### 💻 Programming & Scripting
-
-<img src="https://skillicons.dev/icons?i=java,python,bash,javascript" />
+<img src="https://skillicons.dev/icons?i=jenkins,githubactions,git,github&theme=dark"/>
 
 ### 📊 Monitoring & Observability
 
-<img src="https://skillicons.dev/icons?i=prometheus,grafana" />
+<img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark"/>
+
+### 💻 Programming & Development
+
+<img src="https://skillicons.dev/icons?i=java,python,bash,javascript,react,spring&theme=dark"/>
 
 ### 🗄️ Databases
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres&theme=dark"/>
 
-### 🖥️ Operating Systems
+### 🖥️ Systems & Tools
 
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,windows" />
-
-</div>
-
----
-
-## 📈 GitHub Analytics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Vmshibharadwaj19&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=Vmshibharadwaj19&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vmshibharadwaj19&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🐍 Contribution Animation
-
-<div align="center">
-
-![Contribution Snake](https://raw.githubusercontent.com/Vmshibharadwaj19/Vmshibharadwaj19/output/github-contribution-grid-snake.svg)
-
-</div>
-
----
-
-## 📊 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vmshibharadwaj19&theme=tokyo-night&hide_border=true&area=true" />
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,vscode,idea,postman&theme=dark"/>
 
 </div>
 
@@ -109,29 +91,91 @@ Currently:
 
 ## 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| [Terraform](https://github.com/Vmshibharadwaj19/Terraform) | Infrastructure as Code experiments and cloud automation |
-| [Resume Auto Deploy](https://github.com/Vmshibharadwaj19/Resume-Auto-Deploy-Github-EC2) | Automated resume deployment using GitHub and AWS EC2 |
-| [WebApp AWS](https://github.com/Vmshibharadwaj19/WebApp-Aws) | Web application deployment on AWS |
-| [AWS](https://github.com/Vmshibharadwaj19/Aws) | AWS learning and cloud projects |
-| [My Project](https://github.com/Vmshibharadwaj19/My-projectt) | Development projects and experiments |
+<div align="center">
+
+| Project | Description | Stack |
+|---|---|---|
+| [Terraform](https://github.com/Vmshibharadwaj19/Terraform) | Infrastructure as Code experiments | Terraform, AWS |
+| [Resume Auto Deploy](https://github.com/Vmshibharadwaj19/Resume-Auto-Deploy-Github-EC2) | Automated deployment workflow | GitHub, AWS EC2 |
+| [WebApp AWS](https://github.com/Vmshibharadwaj19/WebApp-Aws) | Web application deployment | AWS |
+| [AWS Projects](https://github.com/Vmshibharadwaj19/Aws) | Cloud learning and experiments | AWS |
+| [Static Website S3](https://github.com/Vmshibharadwaj19/Static-website-s3) | Static hosting on cloud storage | AWS S3 |
+
+</div>
 
 ---
 
-## 🧩 DevOps Mindset
+## 📈 GitHub Power Level
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Vmshibharadwaj19&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=Vmshibharadwaj19&theme=tokyonight&hide_border=true"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vmshibharadwaj19&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Vmshibharadwaj19/Vmshibharadwaj19/output/github-contribution-grid-snake.svg" alt="Contribution Snake"/>
+
+</div>
+
+---
+
+## 🌌 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vmshibharadwaj19&theme=tokyo-night&hide_border=true&area=true&custom_title=Vamshi's%20Contribution%20Timeline"/>
+
+</div>
+
+---
+
+## 🧠 DevOps Terminal
 
 ```bash
-while (problem_exists); do
-    investigate()
-    automate()
-    deploy()
-    monitor()
-    improve()
-done
+vamshi@cloud:~$ ./init-devops.sh
+
+[✓] Cloud infrastructure initialized
+[✓] Terraform modules loading
+[✓] Docker containers running
+[✓] Kubernetes cluster learning
+[✓] CI/CD pipeline configured
+[✓] Monitoring dashboards online
+
+vamshi@cloud:~$ echo "Automate everything possible."
+
+Automate everything possible.
 ```
 
-> Automate repetitive work. Monitor what matters. Build systems that recover.
+---
+
+## 🔥 DevOps Philosophy
+
+<div align="center">
+
+```text
+while (alive) {
+    learn();
+    build();
+    automate();
+    deploy();
+    monitor();
+    improve();
+}
+```
+
+**BUILD ⚡ AUTOMATE ⚡ DEPLOY ⚡ SCALE**
+
+</div>
 
 ---
 
@@ -140,18 +184,20 @@ done
 <div align="center">
 
 <a href="https://github.com/Vmshibharadwaj19">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00F7FF"/>
+</a>
+
+<a href="mailto:vamshibharadwaj19@gmail.com">
+<img src="https://img.shields.io/badge/Email-FF0066?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </div>
 
----
-
 <div align="center">
 
-### ⚡ BUILD • AUTOMATE • DEPLOY • SCALE ⚡
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7B2FFF,100:FF00CC&height=150&section=footer&animation=twinkling"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+### `SYSTEM STATUS: ALWAYS LEARNING`
 
 </div>
 
