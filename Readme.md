@@ -1,183 +1,87 @@
-# 👨‍💻 Vamshi Prasad | Cloud Native Engineer in Progress
+
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=850&lines=DevOps+%7C+Cloud+%7C+Automation;Multi-Cloud+Explorer+%E2%98%81%EF%B8%8F+AWS+%7C+Azure+%7C+GCP;Infrastructure+as+Code+%7C+Terraform;Docker+%7C+Kubernetes+%7C+CI%2FCD;Automating+Everything+That+Can+Be+Automated" alt="Typing SVG" />
+# 👨‍💻 Vamshi | DevOps • Cloud • Automation
 
-<img src="https://komarev.com/ghpvc/?username=Vmshibharadwaj19&label=PROFILE%20VIEWS&color=00F7FF&style=for-the-badge" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=700&lines=DevOps+%7C+Cloud+Engineer;AWS+%7C+Azure+%7C+GCP;Docker+%7C+Kubernetes+%7C+Terraform;CI%2FCD+%7C+Infrastructure+as+Code;Automating+Everything+Possible" alt="Typing animation" />
+
+<img src="https://komarev.com/ghpvc/?username=Vmshibharadwaj19&label=PROFILE+VIEWS&color=00F7FF&style=for-the-badge" alt="Profile views" />
 
 </div>
 
 ---
 
-## ⚡ Who Am I?
+## ⚡ About Me
 
 ```yaml
-name: Vamshi Prasad
-role: Cloud & DevOps Engineer | Software Developer
-interests:
-  - Cloud Engineering
-  - DevOps Automation
+Name: Vamshi
+Role: DevOps / Cloud Engineer
+Focus:
+  - Cloud Infrastructure
   - Infrastructure as Code
-  - Kubernetes & Containerization
-  - Multi-Cloud Architecture
-  - CI/CD Engineering
-  - Observability & Reliability
-mindset: Automate. Deploy. Monitor. Improve. Repeat.
+  - CI/CD Automation
+  - Containerization & Orchestration
+  - Monitoring & Observability
+  - Multi-Cloud Engineering
+
+Currently:
+  - Building cloud-native projects
+  - Exploring Kubernetes and automation
+  - Improving DevOps engineering practices
 ```
 
-🚀 Software developer transitioning deeper into cloud-native engineering and DevOps.
+🚀 Passionate about automation, cloud architecture, infrastructure engineering, and building reliable systems.
 
-☁️ Exploring AWS, Azure, and GCP infrastructure.
-
-⚙️ Building automated infrastructure and deployment workflows.
-
-🐳 Learning container orchestration, scalable systems, and platform engineering.
-
-💻 Background in Java, Spring Boot, REST APIs, and full-stack development.
-
-🧠 Fascinated by how production systems are deployed, secured, monitored, and scaled.
-
-> I don't just want to write applications. I want to understand how they run, scale, survive failures, and reach production.
+🧠 Believe in learning by building, breaking, debugging, and rebuilding.
 
 ---
 
-## 🛠️ Tech Arsenal
+## 🛠️ Tech Stack
 
-### ☁️ Cloud & Infrastructure
+<div align="center">
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp,terraform" />
-</p>
+### ☁️ Cloud Platforms
 
-**Exploring:** Cloud networking, compute, IAM, load balancing, autoscaling, infrastructure automation, and multi-cloud concepts.
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp" />
 
-### 🚀 DevOps & Automation
+### ⚙️ DevOps & Infrastructure
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,githubactions,ansible,bash,linux,git" />
-</p>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible,jenkins" />
 
-**Focus:** CI/CD pipelines, containerization, infrastructure provisioning, deployment automation, and configuration management.
+### 🔄 CI/CD & Version Control
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions" />
+
+### 💻 Programming & Scripting
+
+<img src="https://skillicons.dev/icons?i=java,python,bash,javascript" />
 
 ### 📊 Monitoring & Observability
 
-<p align="center">
 <img src="https://skillicons.dev/icons?i=prometheus,grafana" />
-</p>
 
-**Exploring:** Metrics, dashboards, alerting, centralized logging, monitoring, and reliability engineering.
+### 🗄️ Databases
 
-### 💻 Development
+<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,react,js,html,css,mysql,postgres,python" />
-</p>
+### 🖥️ Operating Systems
 
-**Background:** Java, Spring Boot, REST APIs, React, SQL, and application development.
-
-### 🔧 Tools
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,maven,postman" />
-</p>
-
----
-
-## 🔥 DevOps Journey
-
-```text
-Application Development
-        ↓
-Version Control — Git & GitHub
-        ↓
-CI — Build, Test & Quality Checks
-        ↓
-Containerization — Docker
-        ↓
-Infrastructure as Code — Terraform
-        ↓
-Configuration & Automation
-        ↓
-Deployment — Kubernetes / Cloud
-        ↓
-Monitoring — Prometheus & Grafana
-        ↓
-Continuous Improvement
-```
-
----
-
-## 🌍 Multi-Cloud Exploration
-
-<div align="center">
-
-| ☁️ AWS | 🔷 Azure | 🌐 GCP |
-|:---:|:---:|:---:|
-| Cloud infrastructure | Cloud services | Cloud infrastructure |
-| IAM & networking | Compute & networking | Compute & networking |
-| EC2 & load balancing | Cloud-native services | Kubernetes & cloud services |
-| Terraform automation | IaC exploration | IaC exploration |
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,windows" />
 
 </div>
 
 ---
 
-## 🧪 Projects & Hands-On Labs
-
-### 🏗️ Terraform Infrastructure Labs
-
-Infrastructure as Code experiments and AWS provisioning practice.
-
-- Terraform providers and resources
-- Variables, outputs, and data sources
-- Infrastructure lifecycle management
-- Git-based infrastructure versioning
-
-🔗 [Explore Terraform Repository](https://github.com/Vmshibharadwaj19/Terraform)
-
-### 🔄 Resume Auto Deployment
-
-Automating resume deployment using GitHub Actions and AWS EC2.
-
-- GitHub-based workflow automation
-- Continuous deployment
-- Application hosting
-- Infrastructure integration
-
-🔗 [Resume Auto Deploy](https://github.com/Vmshibharadwaj19/Resume-Auto-Deploy-Github-EC2)
-
-### ☁️ Static Website on AWS
-
-Hands-on static website hosting using AWS storage services.
-
-🔗 [Static Website S3](https://github.com/Vmshibharadwaj19/Static-website-s3)
-
-### 🌐 Web Application Deployment
-
-Java web application deployment experiments using Maven, Apache, SSH, and AWS.
-
-🔗 [WebApp AWS](https://github.com/Vmshibharadwaj19/WebApp-Aws)
-
----
-
-## 📈 GitHub Command Center
+## 📈 GitHub Analytics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Vmshibharadwaj19&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Vmshibharadwaj19&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vmshibharadwaj19&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=Vmshibharadwaj19&theme=tokyonight&hide_border=true" />
 
-<img src="https://streak-stats.demolab.com?user=Vmshibharadwaj19&theme=tokyonight&hide_border=true" />
-
-</div>
-
-### 📡 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vmshibharadwaj19&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vmshibharadwaj19&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -187,51 +91,56 @@ Java web application deployment experiments using Maven, Apache, SSH, and AWS.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Vmshibharadwaj19/Vmshibharadwaj19/output/github-contribution-grid-snake.svg" alt="Animated contribution snake" />
+![Contribution Snake](https://raw.githubusercontent.com/Vmshibharadwaj19/Vmshibharadwaj19/output/github-contribution-grid-snake.svg)
 
 </div>
 
-> To enable the snake animation, configure a GitHub Actions workflow in your profile repository to generate and publish the SVG to the `output` branch.
+---
+
+## 📊 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vmshibharadwaj19&theme=tokyo-night&hide_border=true&area=true" />
+
+</div>
 
 ---
 
-## 🎯 Currently Leveling Up
+## 🚀 Featured Projects
 
-```text
-[████████░░] Terraform & Infrastructure as Code
-[███████░░░] AWS Cloud Engineering
-[██████░░░░] Docker & Kubernetes
-[██████░░░░] CI/CD Pipeline Engineering
-[█████░░░░░] Observability & SRE
-[█████░░░░░] Multi-Cloud Architecture
+| Project | Description |
+|---|---|
+| [Terraform](https://github.com/Vmshibharadwaj19/Terraform) | Infrastructure as Code experiments and cloud automation |
+| [Resume Auto Deploy](https://github.com/Vmshibharadwaj19/Resume-Auto-Deploy-Github-EC2) | Automated resume deployment using GitHub and AWS EC2 |
+| [WebApp AWS](https://github.com/Vmshibharadwaj19/WebApp-Aws) | Web application deployment on AWS |
+| [AWS](https://github.com/Vmshibharadwaj19/Aws) | AWS learning and cloud projects |
+| [My Project](https://github.com/Vmshibharadwaj19/My-projectt) | Development projects and experiments |
+
+---
+
+## 🧩 DevOps Mindset
+
+```bash
+while (problem_exists); do
+    investigate()
+    automate()
+    deploy()
+    monitor()
+    improve()
+done
 ```
 
-*Progress bars represent learning focus, not measured proficiency.*
+> Automate repetitive work. Monitor what matters. Build systems that recover.
 
 ---
 
-## 🧠 Engineering Philosophy
-
-- Infrastructure should be reproducible.
-- Deployments should be automated.
-- Secrets should never be committed.
-- Monitoring should reveal problems before users do.
-- Systems should be designed for failure.
-- Automation should reduce repetitive work.
-- Reliability is an engineering responsibility.
-
----
-
-## 🤝 Connect With Me
+## 🌐 Connect With Me
 
 <div align="center">
-
-<a href="mailto:vamshibharadwaj19@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
 
 <a href="https://github.com/Vmshibharadwaj19">
-<img src="https://img.shields.io/badge/GitHub-Follow_My_Journey-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
@@ -240,8 +149,9 @@ Java web application deployment experiments using Maven, Apache, SSH, and AWS.
 
 <div align="center">
 
-### `while (alive) { learn(); build(); automate(); repeat(); }`
+### ⚡ BUILD • AUTOMATE • DEPLOY • SCALE ⚡
 
-**Building systems. Breaking limits. Automating the boring stuff.** ⚡
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
 
 </div>
+
